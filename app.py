@@ -11,10 +11,19 @@ import json
 from html import escape
 
 import gradio as gr
+import spaces
 
 from doodlecode.codegen import generate_html
 from doodlecode.parsing import LayoutParseError, parse_layout_json
 from doodlecode.vision import ExtractionError, extract_layout
+
+
+@spaces.GPU
+def _zerogpu_startup_check() -> None:
+    """Never called. doodlecode does no GPU work (it's all API calls), but
+    Hugging Face's free ZeroGPU hardware refuses to start a Space with no
+    @spaces.GPU function at all, so this exists only to satisfy that check."""
+    return None
 
 
 def extract(image_path: str | None) -> tuple[str, str]:
