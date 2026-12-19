@@ -1,0 +1,52 @@
+{
+  "boxes": [
+    {
+      "type": "heading",
+      "label": "Sign Up",
+      "x": 0.3375,
+      "y": 0.06666666666666667,
+      "width": 0.325,
+      "height": 0.08333333333333333
+    },
+    {
+      "type": "input",
+      "label": "Name",
+      "x": 0.25,
+      "y": 0.21666666666666667,
+      "width": 0.5,
+      "height": 0.075
+    },
+    {
+      "type": "input",
+      "label": "Email",
+      "x": 0.25,
+      "y": 0.325,
+      "width": 0.5,
+      "height": 0.075
+    },
+    {
+      "type": "input",
+      "label": "Password",
+      "x": 0.25,
+      "y": 0.43333333333333335,
+      "width": 0.5,
+      "height": 0.075
+    },
+    {
+      "type": "checkbox",
+      "label": "Agree to terms",
+      "x": 0.25,
+      "y": 0.55,
+      "width": 0.275,
+      "height": 0.058333333333333334
+    },
+    {
+      "type": "button",
+      "label": "Create Account",
+      "x": 0.35,
+      "y": 0.6666666666666666,
+      "width": 0.3,
+      "height": 0.08333333333333333
+    }
+  ]
+}

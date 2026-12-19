@@ -1,0 +1,44 @@
+{
+  "boxes": [
+    {
+      "type": "heading",
+      "label": "Login",
+      "x": 0.35,
+      "y": 0.1,
+      "width": 0.3,
+      "height": 0.08333333333333333
+    },
+    {
+      "type": "input",
+      "label": "Username",
+      "x": 0.25,
+      "y": 0.26666666666666666,
+      "width": 0.5,
+      "height": 0.08333333333333333
+    },
+    {
+      "type": "input",
+      "label": "Password",
+      "x": 0.25,
+      "y": 0.4,
+      "width": 0.5,
+      "height": 0.08333333333333333
+    },
+    {
+      "type": "button",
+      "label": "Sign In",
+      "x": 0.375,
+      "y": 0.55,
+      "width": 0.25,
+      "height": 0.08333333333333333
+    },
+    {
+      "type": "link",
+      "label": "Forgot password?",
+      "x": 0.375,
+      "y": 0.6666666666666666,
+      "width": 0.25,
+      "height": 0.05
+    }
+  ]
+}

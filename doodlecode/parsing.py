@@ -42,14 +42,21 @@ def parse_layout_json(text: str) -> Layout:
     boxes = []
     for i, item in enumerate(boxes_data):
         try:
+            x, y, width, height = item["x"], item["y"], item["width"], item["height"]
+            # Despite being told to use 0-1 fractions, Gemini sometimes falls back to
+            # its own default bounding-box convention of coordinates normalized to a
+            # 0-1000 grid. If every value for this box is consistent with that scale,
+            # rescale it rather than let the 0-1 clamp below destroy the box.
+            if max(float(x), float(y), float(width), float(height)) > 1.5:
+                x, y, width, height = (v / 1000.0 for v in (x, y, width, height))
             boxes.append(
                 LayoutBox(
                     type=item["type"],
                     label=item.get("label", ""),
-                    x=item["x"],
-                    y=item["y"],
-                    width=item["width"],
-                    height=item["height"],
+                    x=x,
+                    y=y,
+                    width=width,
+                    height=height,
                 )
             )
         except (KeyError, TypeError, ValueError) as exc:

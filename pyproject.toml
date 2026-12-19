@@ -13,6 +13,7 @@ dependencies = ["requests"]
 [project.optional-dependencies]
 dev = ["pytest"]
 app = ["gradio"]
+eval = ["pillow"]
 
 [tool.setuptools.packages.find]
 include = ["doodlecode*"]
