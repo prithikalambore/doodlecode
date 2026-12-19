@@ -16,7 +16,7 @@ import requests
 from .parsing import LayoutParseError, parse_layout_json
 from .schema import COMPONENT_TYPES, Layout
 
-GEMINI_MODEL = "gemini-2.0-flash"
+GEMINI_MODEL = "gemini-2.5-flash"
 GEMINI_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
 
 # Free-tier vision model on OpenRouter. Free-model availability on OpenRouter
