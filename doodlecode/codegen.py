@@ -33,11 +33,13 @@ BASE_CSS = """
 :root { color-scheme: light; }
 body { margin: 0; background: #fff; color: #111; }
 .doodlecode-canvas { position: relative; width: 100%; aspect-ratio: 4 / 3; border: 1px solid #ccc; background: #fff; }
-.doodlecode-box { position: absolute; box-sizing: border-box; padding: 4px; overflow: hidden; }
+.doodlecode-box { position: absolute; box-sizing: border-box; padding: 4px; overflow: hidden; display: flex; align-items: center; }
 .doodlecode-box.container { border: 1px dashed #999; }
 .doodlecode-box img { width: 100%; height: 100%; object-fit: cover; }
 .doodlecode-box button { width: 100%; height: 100%; }
 .doodlecode-box input[type="text"] { width: 100%; height: 100%; }
+.doodlecode-box h2 { margin: 0; line-height: 1.2; font-size: 18px; overflow-wrap: anywhere; }
+.doodlecode-box p { margin: 0; line-height: 1.2; font-size: 14px; overflow-wrap: anywhere; }
 """
 
 

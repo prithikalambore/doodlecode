@@ -39,6 +39,10 @@ class LayoutBox:
         for name in ("x", "y", "width", "height"):
             value = getattr(self, name)
             setattr(self, name, min(1.0, max(0.0, float(value))))
+        # A box can't extend past the sketch's own edges, no matter what the
+        # vision model reported — clamp so x+width and y+height stay <= 1.
+        self.width = min(self.width, 1.0 - self.x)
+        self.height = min(self.height, 1.0 - self.y)
 
 
 @dataclass
