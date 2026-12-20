@@ -30,7 +30,9 @@ _TAG_BUILDERS = {
 }
 
 BASE_CSS = """
-.doodlecode-canvas { position: relative; width: 100%; aspect-ratio: 4 / 3; border: 1px solid #ccc; }
+:root { color-scheme: light; }
+body { margin: 0; background: #fff; color: #111; }
+.doodlecode-canvas { position: relative; width: 100%; aspect-ratio: 4 / 3; border: 1px solid #ccc; background: #fff; }
 .doodlecode-box { position: absolute; box-sizing: border-box; padding: 4px; overflow: hidden; }
 .doodlecode-box.container { border: 1px dashed #999; }
 .doodlecode-box img { width: 100%; height: 100%; object-fit: cover; }
