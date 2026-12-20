@@ -64,7 +64,15 @@ def _call_gemini(image_b64: str, mime: str, api_key: str) -> str:
                         {"inline_data": {"mime_type": mime, "data": image_b64}},
                     ]
                 }
-            ]
+            ],
+            # Gemini 2.5 Flash's internal "thinking" tokens can otherwise consume
+            # the whole output budget before any JSON is written, truncating the
+            # response mid-value on denser sketches. This task needs no reasoning
+            # trace, just the JSON, so thinking is turned off outright.
+            "generationConfig": {
+                "maxOutputTokens": 4096,
+                "thinkingConfig": {"thinkingBudget": 0},
+            },
         },
         timeout=30,
     )
